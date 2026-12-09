@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "title": "Mehul Singh",
+    "description": "Mehul Singh, researcher in computational physics and artificial intelligence. Building from first principles."
+  },
+  "theme": {
+    "bg": "#0a0a0a",
+    "surface": "#161616",
+    "surface_2": "#1e1e1e",
+    "line": "rgba(255,255,255,0.08)",
+    "text": "#f5f5f5",
+    "muted": "#9a9a9a",
+    "accent": "#ffffff",
+    "font": "Work Sans",
+    "photo_grayscale": true
+  },
+  "profile": {
+    "name": "Mehul Singh",
+    "role": "Researcher",
+    "fields": "Computational Physics · Artificial Intelligence · Systems",
+    "photo": "",
+    "headline": "I work on hard problems by going back to first principles.",
+    "summary": [
+      "I'm a researcher working where physics, artificial intelligence and computing meet. Before building anything, I look for the one assumption it really rests on, and make sure it holds.",
+      "That leads to ambitious work: simulating physical systems, designing machines that learn more like people do, and building the foundations myself, so nothing important is a black box."
+    ],
+    "note": ""
+  },
+  "nav": [
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Focus",
+      "href": "#focus"
+    },
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "Explore",
+      "href": "#explore"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "sections": [
+    {
+      "id": "about",
+      "enabled": true
+    },
+    {
+      "id": "highlights",
+      "enabled": true
+    },
+    {
+      "id": "venture",
+      "enabled": false
+    },
+    {
+      "id": "perspective",
+      "enabled": true
+    },
+    {
+      "id": "focus",
+      "enabled": true
+    },
+    {
+      "id": "work",
+      "enabled": true
+    },
+    {
+      "id": "explore",
+      "enabled": true
+    },
+    {
+      "id": "endorsements",
+      "enabled": true
+    },
+    {
+      "id": "contact",
+      "enabled": true
+    }
+  ],
+  "highlights": [
+    {
+      "value": "First principles",
+      "label": "Every system taken back to its base assumptions before it is built"
+    },
+    {
+      "value": "Physics × AI",
+      "label": "Research where computational physics and machine intelligence meet"
+    },
+    {
+      "value": "End to end",
+      "label": "From the research question to the working system, built in-house"
+    }
+  ],
+  "venture": {
+    "label": "Venture",
+    "name": "Your company name",
+    "role": "Founder",
+    "url": "https://example.com",
+    "description": "One or two sentences on what the company does and why it matters. Switch this section on, and change profile.role to your founder title, when you're ready to share this page as an executive profile.",
+    "cta": "Visit the company"
+  },
+  "perspective": {
+    "quote": "A system is only as sound as the assumption it rests on. I would rather spend a month finding that assumption than a year building on the wrong one."
+  },
+  "focus": {
+    "label": "Focus",
+    "intro": "Three questions behind my work",
+    "areas": [
+      {
+        "title": "Computational physics",
+        "text": "How can computation help us understand physical systems, and what can physics teach us about how computation and learning should work?"
+      },
+      {
+        "title": "Human-like intelligence",
+        "text": "Can machines learn and adapt more the way people do, instead of only getting bigger?"
+      },
+      {
+        "title": "Foundations of computing",
+        "text": "What changes when you build the core systems yourself and understand every layer they stand on?"
+      }
+    ]
+  },
+  "work": {
+    "label": "Work",
+    "intro": "Selected work",
+    "note": "",
+    "items": [
+      {
+        "title": "An Adaptive & Dynamic Network Topology for Efficient Communication in Large-Scale Distributed Systems",
+        "summary": "",
+        "status": "Ongoing Research"
+      },
+      {
+        "title": "Inpherra",
+        "summary": "A machine-learning framework written from the ground up, to understand and rethink how modern AI actually works underneath.",
+        "status": "Ongoing",
+        "depth": "https://mehul.engineer"
+      },
+      {
+        "title": "yourNode",
+        "summary": "Private, encrypted access to your own computer from anywhere, without handing your files to anyone else's servers.",
+        "status": "Ongoing",
+        "depth": "https://mehul.engineer"
+      },
+      {
+        "title": "BBRES-RNG",
+        "summary": "Turns the natural unpredictability inside a computer into high-quality randomness for security. It met the U.S. NIST statistical test standard.",
+        "status": "Completed",
+        "depth": "https://mehul.engineer/articles/article.html?id=sys-eng%2F001"
+      }
+    ]
+  },
+  "explore": {
+    "label": "Explore",
+    "intro": "Research and engineering each have their own home",
+    "doors": [
+      {
+        "kicker": "Computational physics",
+        "name": "increment.ing",
+        "text": "Research into physical systems through simulation, and what physics can teach us about computation.",
+        "url": "https://increment.ing"
+      },
+      {
+        "kicker": "Research sandbox",
+        "name": "evolves.cc",
+        "text": "Early-stage experiments across physics, AI and algorithms, before they become projects.",
+        "url": "https://evolves.cc"
+      },
+      {
+        "kicker": "Engineering portfolio",
+        "name": "mehul.engineer",
+        "text": "The full technical record: architecture, benchmarks, write-ups and code.",
+        "url": "https://mehul.engineer"
+      }
+    ]
+  },
+  "endorsements": {
+    "label": "In others' words",
+    "items": [
+      {
+        "quote": "He stands out for his research-oriented mindset, focusing on fundamental understanding rather than superficial solutions.",
+        "name": "Dr. Ankur Soam",
+        "credential": "Ph.D. IIT Bombay"
+      },
+      {
+        "quote": "He has a deep understanding of LLMs, software architecture and drives methodical, data-backed innovation.",
+        "name": "Suraj Prakash",
+        "credential": "Former CEO, TEXMiN Foundation, IIT (ISM) Dhanbad"
+      },
+      {
+        "quote": "What distinguishes Mehul is his ability to combine conceptual depth with practical system-building skills.",
+        "name": "Dr. Surbhi Sharma",
+        "credential": "Ph.D., Banasthali Vidyapith"
+      },
+      {
+        "quote": "He considers architecture, usability, scalability and the broader implications of technical decisions rather than focusing solely on functionality.",
+        "name": "Dr. Shishir Singh Chauhan",
+        "credential": "Ph.D., NIT Jamshedpur"
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "lead": "For research collaborations, academic enquiries and serious conversations about ideas.",
+    "email": "contact@mehulsingh.in",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mehulengineer"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mehul-engineer"
+      },
+      {
+        "label": "mehul.engineer",
+        "url": "https://mehul.engineer"
+      }
+    ]
+  }
+}
