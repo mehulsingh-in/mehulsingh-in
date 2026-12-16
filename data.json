@@ -159,20 +159,26 @@
       }
     ]
   },
-  "explore": {
+    "explore": {
     "label": "Explore",
-    "intro": "Research and engineering each have their own home",
+    "intro": "Ideas, work and writing each have their own home",
     "doors": [
       {
-        "kicker": "Research lab",
+        "kicker": "Ideas & principles",
         "name": "interpret.cc",
-        "text": "Philosophy and computational physics: what our theories actually say about the world, and how simulation can test it.",
+        "text": "Principles from philosophy, nature and physics, interpreted into solutions for computing. My views, and the projects that grow from them.",
         "url": "https://interpret.cc"
+      },
+      {
+        "kicker": "Research lab",
+        "name": "evolves.cc",
+        "text": "The work itself: implementations, results and releases, documented in full depth.",
+        "url": "https://evolves.cc"
       },
       {
         "kicker": "Engineering portfolio",
         "name": "mehul.engineer",
-        "text": "The full technical record: architecture, benchmarks, write-ups and code.",
+        "text": "Projects, experience and readable write-ups: a clear picture of what I've built and where I've worked.",
         "url": "https://mehul.engineer"
       }
     ]
