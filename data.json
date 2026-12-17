@@ -59,7 +59,7 @@
     },
     {
       "id": "venture",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "perspective",
@@ -142,14 +142,12 @@
       {
         "title": "Inpherra",
         "summary": "A machine-learning framework written from the ground up, to understand and rethink how modern AI actually works underneath.",
-        "status": "Ongoing",
-        "depth": "https://mehul.engineer"
+        "status": "Ongoing"
       },
       {
         "title": "yourNode",
         "summary": "Private, encrypted access to your own computer from anywhere, without handing your files to anyone else's servers.",
-        "status": "Ongoing",
-        "depth": "https://mehul.engineer"
+        "status": "Ongoing"
       },
       {
         "title": "BBRES-RNG",
